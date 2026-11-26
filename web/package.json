@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@freeappstore/sdk": "^0.17.2",
+    "@freeappstore/sdk": "^0.20.0",
     "jsqr": "^1.4.0",
     "jszip": "^3.10.1",
     "mammoth": "^1.12.0",
