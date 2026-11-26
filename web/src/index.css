@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@source "../node_modules/@freeappstore/sdk/dist";
+@source "../../node_modules/@freeappstore/sdk/dist";
 
 @keyframes avatar-pulse {
   0%, 100% { transform: scale(1); opacity: 1; }
